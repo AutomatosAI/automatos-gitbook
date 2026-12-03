@@ -1,73 +1,56 @@
 ---
-description: Step-by-step guide to creating a new agent.
+description: How to create a new agent.
 ---
 
 # Creating an Agent
 
-Click **+ Create Agent** from the Agent Management page to open the creation dialog. It has five steps: **Config**, **Persona**, **Model**, **Tools** and **Capabilities**. Use **Next** and **Previous** to move between them.
+Click **New agent** on the Roster. A short form opens with four fields. When you click **Create agent**, the new agent's page opens on its **General** tab, with every tab available. You choose the persona, model, tools and capabilities there.
 
 {% hint style="info" %}
-There are no agent templates in this dialog. To start from a ready-made agent, install one from the [Marketplace](../marketplace/agents.md) and customise it.
+There are no agent templates in this form. To start from a ready-made agent, install one from the [Marketplace](../marketplace/agents.md) and customise it.
 {% endhint %}
 
-## Step 1: Config
+## The New agent form
 
 | Field | Required | Description |
 | --- | --- | --- |
-| **Category** | Yes | The kind of work the agent does: Analytics, Business, Communication, Design, Development, Education, General, HR, Legal, Marketing, Productivity, Research, Sales, Support, Writing or Custom |
-| **Agent Name** | Yes | A display name for the agent |
-| **Description** | Recommended | What the agent does — used by the router for matching |
-| **Tags** | No | Comma-separated keywords that describe the agent's strengths |
-| **Share to Marketplace** | No | Submits the agent to the marketplace approval queue with the same name, description, category and tags |
+| **Category** | Yes | The kind of work the agent does: Analytics, Business, Communication, Design, Development, Education, General, HR, Legal, Marketing, Productivity, Research, Sales, Support, Writing or Custom. Choose it first |
+| **Agent name** | Yes | A display name for the agent |
+| **Description** | No | What the agent does, in a sentence or two. The router uses it for matching, so a clear one helps |
+| **Tags** | No | Keywords that describe the agent's strengths, separated by commas |
+| **Runtime** | Only if your install offers it | Local edition only. Where the agent runs: an API model, or a session on your own machine. You can change it later on the Model tab |
 
 {% hint style="info" %}
 Write a clear, specific description. The Universal Router uses it to decide when to send messages to this agent. "Handles code reviews for JavaScript and TypeScript" is better than "Code stuff".
 {% endhint %}
 
-## Step 2: Persona
+The new agent starts on your workspace's default model, the model Auto runs on. Change it on the **Model** tab.
 
-A persona sets the agent's personality, voice and working style. Choose one of three options:
+People with read-only access cannot create agents. **New agent** is switched off for them.
 
-- **No Persona** — default behaviour
-- **Predefined** — pick a persona preset. The list shows the presets that match the category you chose in step 1 (choose the Custom category to see them all). The built-in presets are Senior Engineer, Code Reviewer, DevOps / SRE Engineer, Content Strategist, SEO Specialist, Sales Development Representative, Account Executive, Customer Success Manager, Technical Support Engineer and Customer Advocate, plus any personas your workspace has added.
-- **Custom** — write your own persona prompt. If you selected a preset first, its prompt is filled in as a starting point.
+## What to set next
 
-<!-- IMAGE: Persona step in the create agent dialog -->
+The agent's page opens on General. Each of these tabs sets one part of the agent:
 
-## Step 3: Model
-
-Choose which model powers this agent and tune its parameters:
-
-| Setting | Description |
+| Tab | What you set |
 | --- | --- |
-| **Runtime** (local edition only) | Where the agent runs: an API model, or your own Claude Code / CLI session |
-| **Model** | The model, and the provider that serves it |
-| **Temperature** | Controls creativity (0 = deterministic, higher = more creative) |
-| **Max Output Tokens** | Maximum response length |
-| **Top P**, **Frequency Penalty**, **Presence Penalty** | Advanced sampling settings |
-| **Fallback Model** | Optional model used if the main one is unavailable |
+| **Persona** | The agent's personality, voice and working style: no persona, a predefined one, or your own |
+| **Capabilities** | The capabilities and skills the agent may use |
+| **Model** | Where the agent runs, which model it answers with, and its settings |
+| **Tools** | The apps the agent may use |
+| **Heartbeat** | Periodic check-ins the agent makes on its own |
 
-<!-- IMAGE: Model step showing the model selector and parameters -->
+Click **Save** after you change a tab. See [The Agent Page](configuration.md) for each tab.
 
-## Step 4: Tools
+To share the agent with other workspaces, use **Share to Marketplace** on the General tab.
 
-Choose the tools this agent can use, from the apps connected in [Tools & Integrations](../tools/README.md). If no tools are listed, connect an app there first.
-
-## Step 5: Capabilities
-
-Choose the capabilities (plugins enabled for your workspace) that teach the agent new skills. If none are enabled yet, you can assign capabilities later.
-
-Click **Create Agent**. The agent appears on the roster immediately and is ready to receive messages through Chat.
-
-{% hint style="success" %}
-You can change these settings later from the [Agent Details](details.md) panel.
-{% endhint %}
+The agent appears on the Roster at once and is ready to receive messages through Chat.
 
 ## Testing your agent
 
 After creating an agent, test it before relying on it for production work:
 
-1. **Chat test** — open Chat, select your agent from the dropdown, and send a few messages. Check that it responds appropriately and uses its assigned tools.
+1. **Chat test** — click **Chat** on the agent's page, or open Chat and select your agent from the dropdown. Send a few messages. Check that it responds appropriately and uses its assigned tools.
 2. **Review routing** — send messages in Auto mode and check that the router correctly directs relevant queries to your new agent. If not, improve the agent's description.
 
 {% hint style="info" %}
@@ -76,7 +59,7 @@ New agents take a few routing cycles to be picked up by the semantic and cache t
 
 ## Prompt engineering tips
 
-Your agent's system prompt is the single biggest factor in response quality. Follow these guidelines:
+Your agent's persona prompt is the single biggest factor in response quality. Follow these guidelines:
 
 ### Be specific about the role
 Bad: "You are a helpful assistant"

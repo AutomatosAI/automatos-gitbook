@@ -4,9 +4,7 @@ description: Tool connection security, permissions, and auditing.
 
 # Security
 
-The Security tab on the Tools page shows the health and security posture of your tool connections.
-
-<!-- IMAGE: Tools Security tab showing connection health status -->
+This page describes the health and security of your tool connections. The Tools & Integrations page has no Security tab.
 
 ## Connection health
 

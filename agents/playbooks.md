@@ -6,8 +6,6 @@ description: Create multi-step workflows that coordinate agents.
 
 Playbooks are multi-step workflows that chain multiple agents together to complete complex tasks. Define the steps once, run them on demand or on a schedule.
 
-<!-- IMAGE: Playbooks tab showing a list of saved playbooks -->
-
 ## What is a playbook?
 
 A playbook defines:
@@ -18,7 +16,7 @@ A playbook defines:
 
 ## Creating a playbook
 
-1. Click **+ Create Playbook** from the Playbooks tab
+1. Click **+ Create Playbook** after you open **Assignments** in the menu and choose its **Playbooks** tab
 2. Give it a name and description
 3. Add steps, assigning each to an agent
 4. Configure inputs and flow control

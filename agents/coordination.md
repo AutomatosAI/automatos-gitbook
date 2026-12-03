@@ -4,9 +4,7 @@ description: Manage how agents work together as teams.
 
 # Coordination
 
-The Coordination tab manages multi-agent collaboration — how agents communicate, delegate tasks, and work together.
-
-<!-- IMAGE: Coordination tab showing agent team assignments -->
+Coordination covers multi-agent collaboration — how agents communicate, delegate tasks, and work together.
 
 ## Team assignments
 

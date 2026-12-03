@@ -4,7 +4,7 @@ description: Upload, browse, and manage documents in your knowledge base.
 
 # Documents
 
-The Documents tab is the main document management interface. It has six sub-tabs for different aspects of document handling.
+Documents is the first page under **Knowledge Base** in the menu, and the main document management interface. It has six tabs: **Library**, **Processing**, **Multimodal**, **Search**, **RAG Test** and **Upload**. The **Processing** tab's label shows a count: the documents that are not finished yet, that is, still being processed or failed.
 
 ## Library
 
@@ -40,7 +40,7 @@ Bulk upload interface:
 <!-- IMAGE: Upload interface with drag-and-drop zone and processing queue -->
 
 {% hint style="info" %}
-Large files are processed asynchronously. Check the Processing sub-tab for status updates.
+Large files are processed asynchronously. Check the Processing tab for status updates.
 {% endhint %}
 
 ## Processing
@@ -62,9 +62,9 @@ This is exactly what your agents see when they search your knowledge base during
 
 <!-- IMAGE: Search interface showing query results with relevance scores -->
 
-## RAG
+## RAG Test
 
-Configure retrieval-augmented generation settings:
+Try retrieval-augmented generation and its settings:
 - **Top K** — number of chunks retrieved per query
 - **Similarity threshold** — minimum relevance score
 - **Reranking** — enable/disable result reranking

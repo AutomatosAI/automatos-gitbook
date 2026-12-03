@@ -16,8 +16,7 @@
 * [Agents](agents/README.md)
   * [Agent Roster](agents/roster.md)
   * [Creating an Agent](agents/creating.md)
-  * [Agent Details](agents/details.md)
-  * [Configuration](agents/configuration.md)
+  * [The Agent Page](agents/configuration.md)
   * [Coordination](agents/coordination.md)
   * [Playbooks](agents/playbooks.md)
 

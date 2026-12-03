@@ -8,12 +8,15 @@ To give your agents access to an external service, you need to connect it first.
 
 ## Step-by-step
 
-1. Go to **Tools & Integrations** from the sidebar
-2. Browse the Applications tab or search for the app you want
-3. Click the app card
-4. Click **Connect** or **Add**
-5. Authenticate (OAuth flow or API key, depending on the app)
-6. Confirm permissions
+1. Go to **Tools & Integrations** from the menu
+2. Search for the app you want, or find it in **All apps**. Use the category filter to narrow the list
+3. Click **Connect** on the app's card. A sign-in window opens at once
+4. Sign in to the app in that window
+5. When the sign-in finishes, the app moves to **Your apps**
+
+Only a workspace owner or admin can connect an app. Anyone else sees "Ask an owner or admin to connect". If you close the sign-in window before it finishes, you are told, and you can press **Connect** again.
+
+To connect an app an agent already has, find it under **Needs connecting** and click **Connect** there. If its sign-in has expired, the button reads **Reconnect**.
 
 <!-- IMAGE: OAuth authentication flow for connecting GitHub -->
 
@@ -58,10 +61,10 @@ Store keys securely in [Settings → Credentials](../settings/credentials.md).
 ## Disconnecting
 
 To remove a connection:
-1. Click the connected app card
+1. Click the connected app's card, or its **View** or **Manage** button, to open its details
 2. Click **Disconnect**
-3. Confirm
+3. Confirm. The question lists the agents that use the app
 
 {% hint style="warning" %}
-Disconnecting an app immediately revokes access for all agents using that tool. They will receive errors on the next tool call.
+Agents that use a disconnected app keep it assigned, but they cannot use it until it is connected again. The app then shows under **Needs connecting**.
 {% endhint %}
