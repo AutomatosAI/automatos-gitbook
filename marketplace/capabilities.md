@@ -18,7 +18,7 @@ Plugins are bundled packages that extend agent functionality. A plugin can inclu
 1. Browse the Plugins sub-tab
 2. Click a plugin card for details
 3. Click **Install**
-4. Assign to agents from the [Agent Details → Plugins](../agents/details.md) tab
+4. Turn it on for agents on the **Capabilities** tab of the [agent's page](../agents/configuration.md)
 
 <!-- IMAGE: Plugins sub-tab showing available plugin cards -->
 {% endtab %}
@@ -48,5 +48,5 @@ Skills are defined by a `SKILL.md` file in a git repository with instructions, p
 - **Available** items are in the marketplace but not yet installed
 
 {% hint style="info" %}
-You can also create custom plugins and skills from your own repositories. See [Agent Plugins & Skills](../agents/details.md) in the Agent Details section.
+You can also create custom plugins and skills from your own repositories. See [The Agent Page](../agents/configuration.md) for how capabilities and skills are switched on for an agent.
 {% endhint %}

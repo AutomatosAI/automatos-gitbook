@@ -87,7 +87,7 @@ Use the archive search to find past missions by:
 - Agent filter
 
 {% hint style="info" %}
-Mission statistics (total count, success rates, average duration) are available in **Analytics → Workflows**. Per-agent mission history is visible in the Agent Details panel.
+Mission statistics (total count, success rates, average duration) are available in **Analytics → Workflows**. An agent's recent work is listed in the Recent activity section of its **Activity** tab.
 {% endhint %}
 
 ## Related

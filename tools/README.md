@@ -10,29 +10,25 @@ The Tools page lets you connect external applications to your workspace. Once co
 
 ## Page layout
 
-{% tabs %}
-{% tab title="Applications" %}
-Browse and manage connected tools. Each tool card shows:
-- App name and icon
-- Connection status (Connected / Available)
-- Number of tools and triggers available
-- Assigned agent count
+The page has no tabs and no row of number cards. From top to bottom it has:
 
-Search and filter by category: api services, productivity, developer tools, CRM, email marketing, analytics, and more.
+- **The head.** It shows the title and how many apps the catalogue holds. System administrators also see when the catalogue was last synced and a **Sync** button.
+- **A search box and a Grid or List switch.** Search finds apps by name. The switch changes every section between cards and rows.
+- **Needs connecting.** Shown only when something needs it: apps an agent has been given that your workspace has not connected, and apps whose sign-in has expired. Each shows which agents need it.
+- **Your apps.** The apps you have connected. You can sort them by **Name** or **Updated**.
+- **All apps.** The full catalogue, with a category filter and **Load more**.
+
+If no Composio key is set up, a card at the top of the page says so.
+
+### App cards
+
+An app that is not connected shows its logo, name, category, how many tools and triggers it has, and how it signs in. It has a **Connect** button (**Reconnect** if its sign-in expired). People who may not connect apps see "Ask an owner or admin to connect" instead.
+
+A connected app shows its logo, name and category, with **View** and **Manage** buttons.
+
+Click any card to open the app's details. They list its tools, with a switch for each, and its triggers. A connected app has **Disconnect** at the foot. Only a workspace owner or admin can connect or disconnect an app, or save changes to its tools.
 
 [Managing connections →](connecting-apps.md)
-{% endtab %}
-
-{% tab title="Security" %}
-Security status for your tool connections:
-- Authentication health
-- Permission scopes
-- Credential expiry warnings
-- Access audit log
-
-[Security details →](security.md)
-{% endtab %}
-{% endtabs %}
 
 ## How tools work
 
@@ -41,16 +37,6 @@ Security status for your tool connections:
 3. **Agents use it** automatically when relevant — the tool router decides when to call tools based on the conversation context
 
 Tools are powered by **Composio**, which provides 1,000+ pre-built integrations with a unified API. On the local edition, bring your own Composio key.
-
-## Stats bar
-
-| Metric | Description |
-| --- | --- |
-| **Connected** | Number of apps currently authenticated |
-| **Available** | Total integrations you can connect |
-| **Sync** | Button to refresh connection status |
-
-<!-- IMAGE: Stats bar showing 19 Connected, 1,000+ Available -->
 
 {% hint style="info" %}
 You don't need to connect everything upfront. Start with the tools your agents need most (GitHub, Slack, etc.) and add more as needed.

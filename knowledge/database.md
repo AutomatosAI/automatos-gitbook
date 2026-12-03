@@ -4,7 +4,7 @@ description: Query your data with SQL or natural language.
 
 # Database
 
-The Database tab provides direct access to your workspace data through SQL and natural language queries.
+The Database page provides direct access to your workspace data through SQL and natural language queries.
 
 <!-- IMAGE: Database tab showing SQL Explorer with query results -->
 

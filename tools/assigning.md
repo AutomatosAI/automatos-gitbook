@@ -16,13 +16,14 @@ Once a tool is connected to your workspace, you assign it to specific agents. On
 
 <!-- IMAGE: Tool assignment dialog showing agent selection checkboxes -->
 
-## From the Agent Details panel
+## From the agent's page
 
 1. Open an agent from the [Agent Roster](../agents/roster.md)
-2. Go to the **Plugins** tab
-3. Click **+ Add Tool**
-4. Select from connected tools
-5. Save
+2. Go to the **Tools** tab
+3. Tick the connected apps the agent may use
+4. Click **Save**
+
+You can also search for an app that is not connected yet and click **Connect** without leaving the agent's page. Only a workspace owner or admin can connect an app. See [The Agent Page](../agents/configuration.md#tools).
 
 ## Permission levels
 

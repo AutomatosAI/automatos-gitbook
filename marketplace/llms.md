@@ -29,7 +29,7 @@ Each model card shows:
 
 ## Selecting models
 
-Models are assigned to agents during [agent creation](../agents/creating.md) or editing. The LLMs tab helps you compare options before deciding.
+Models are chosen for an agent on the **Model** tab of its [agent page](../agents/configuration.md#model). The LLMs tab helps you compare options before deciding.
 
 {% hint style="info" %}
 OpenRouter is the default provider and gives you access to most models through a single API key. Configure your API key in [Settings → Credentials](../settings/credentials.md).

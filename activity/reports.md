@@ -68,4 +68,4 @@ A typical agent report includes:
 
 ### Grading reports
 
-Each report can be graded for quality. This feedback helps the system improve future report generation. Grades are visible in the Agent Details → Reports tab.
+Each report can be graded for quality. This feedback helps the system improve future report generation. Grades are visible in the Reports section of the agent's **Activity** tab.

@@ -22,7 +22,7 @@ Installing a marketplace agent adds to your workspace:
 2. Click an agent card to see details
 3. Click **Install**
 4. The agent appears on your [Agent Roster](../agents/roster.md)
-5. Customise if needed
+5. Customise if needed, on the agent's own page
 
 {% hint style="info" %}
 Installed agents are copies — you can modify them freely without affecting the marketplace listing.
@@ -31,7 +31,9 @@ Installed agents are copies — you can modify them freely without affecting the
 ## Publishing your own agents
 
 Share your agent configurations with the community:
-1. Configure an agent in your workspace
-2. Click **Publish to Marketplace** from the agent details
-3. Add a description and category
-4. Submit for review
+1. Set up an agent in your workspace and open its page
+2. On the **General** tab, click **Share to Marketplace**
+3. The page asks once, in place: "Share *agent name* to the Marketplace?" Click **Share** to confirm, or **Cancel**
+4. The agent is shared with its name, description, category and tags. Trusted creators (5+ approved items) are published at once. New contributors go through a quick review
+
+Sharing puts a copy in the Marketplace. The agent stays in your workspace and you are credited as its creator.

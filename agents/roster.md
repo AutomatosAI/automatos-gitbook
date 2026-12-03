@@ -1,60 +1,60 @@
 ---
-description: Browse and manage all agents in your workspace.
+description: Browse and open all agents in your workspace.
 ---
 
 # Agent Roster
 
-The Agent Roster is the default view on the Agents page. It shows all agents in your workspace as cards in a grid layout.
+The Roster is the first page under **Agent Management** in the menu. It lists all agents in your workspace.
 
-<!-- IMAGE: Agent Roster tab showing grid of agent cards with status indicators -->
+<!-- IMAGE: Agent Roster showing agent cards -->
 
-## Agent cards
+## Cards and list
 
-Each card displays:
+Switch between **Grid** and **List** at the top right of the toolbar. Grid shows one card per agent. List shows one row per agent.
+
+A card shows:
 
 | Field | Description |
 | --- | --- |
-| **Name** | The agent's display name (e.g., Auto, Brand Designer) |
-| **Category** | Agent type — custom, support, code_architect, etc. |
-| **Model** | The LLM model this agent uses (shown as a badge) |
+| **Name** | The agent's display name (for example Auto or Brand Designer) |
+| **Job title** | The short role label, if the agent has one |
+| **Category** | The kind of work the agent does |
+| **Model** | The model the agent uses |
 | **Success Rate** | Percentage of tasks completed successfully |
-| **Tasks Completed** | Total number of tasks this agent has handled |
-| **Capabilities** | Tags showing the agent's key skills |
-| **Status** | Green dot = online, grey = idle |
+| **Tasks Completed** | Total number of tasks the agent has handled |
+| **Capabilities** | The agent's key skills |
+| **Status** | Active, Paused or Error |
 
-<!-- IMAGE: Close-up of a single agent card showing all fields -->
+An agent pinned to Chat shows a pin mark.
 
-## Filtering and search
+## Opening an agent
 
-### Status filter
+Click a card or a row to open the agent's page. See [The Agent Page](configuration.md).
 
-Toggle between:
-- **Active** — agents currently online and working
-- **Idle** — agents that are configured but not actively processing
+## Search and filters
 
-### Search
+Type in the search bar to filter agents by name, job title, category or capabilities. The list narrows as you type.
 
-Type in the search bar to filter agents by name, type, or capabilities. Search is instant and filters the card grid in real-time.
+The status filter has these choices:
 
-<!-- IMAGE: Search bar with filter results showing matching agents -->
+- **All**
+- **Active**: agents that are switched on
+- **Paused**: agents that are not active. Any agent that is not active reads as Paused
+- **Needs attention**: agents that cannot run. This choice appears only when at least one agent cannot run. Open the agent to see the reason and, where there is one, the fix.
 
-## Agent actions
+## Adding an agent
 
-Click any agent card to open the [Agent Details](details.md) panel. From there you can:
-- View performance metrics and workload
-- Edit configuration
-- Assign or remove plugins
-- Read agent reports
+Click **New agent** at the top of the page. See [Creating an Agent](creating.md).
 
-Right-click or use the card menu (three dots) for quick actions:
-- **Edit** — modify agent settings
-- **Duplicate** — create a copy with the same configuration
-- **Delete** — remove the agent from your workspace
-
-{% hint style="warning" %}
-Deleting an agent is permanent. Its conversation history and reports are retained, but the agent configuration is removed.
-{% endhint %}
+You change, pause, share or delete an agent on its own page, not from the Roster.
 
 ## Refresh
 
-Click **Refresh** in the top right to reload agent statuses. This is useful after deploying changes or restarting services.
+Click **Refresh** at the top right to reload the agents.
+
+## Org Chart and Skills
+
+Two more pages sit beside the Roster under **Agent Management**:
+
+- **Org Chart** shows your agents and who reports to whom.
+- **Skills** manages the skills in your workspace. You switch a skill on for an agent on that agent's **Capabilities** tab.

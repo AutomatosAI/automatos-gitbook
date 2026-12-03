@@ -4,64 +4,31 @@ description: Create, configure, and manage your AI workforce.
 
 # Agents
 
-The Agent Management page is where you build and manage your AI workforce. Each agent is a specialised AI worker with its own model, persona, tools, and skills.
+Agent Management is where you build and manage your AI workforce. Each agent is a specialised AI worker with its own model, persona, tools, and skills.
 
-<!-- IMAGE: Agent Management page showing roster with agent cards and stats bar -->
+<!-- IMAGE: Agent Management Roster showing agent cards -->
 
-## Page layout
+## Where things are
 
-The Agent Management page has four main tabs:
+Agent Management has three pages. Each is an entry under **Agent Management** in the menu.
 
-{% tabs %}
-{% tab title="Agent Roster" %}
-Your agent directory. Browse all agents as cards, filter by status (Active / Idle), search by name or capability. Each card shows:
-- Agent name, category, and model
-- Success rate percentage
-- Tasks completed and capabilities count
-- Status indicator (online/offline)
-
-[Full guide →](roster.md)
-{% endtab %}
-
-{% tab title="Configuration" %}
-Global agent settings — default models, shared prompts, and system-wide configuration that applies across agents.
-
-[Full guide →](configuration.md)
-{% endtab %}
-
-{% tab title="Coordination" %}
-Manage how agents work together — team assignments, delegation rules, and inter-agent communication settings.
-
-[Full guide →](coordination.md)
-{% endtab %}
-
-{% tab title="Playbooks" %}
-Multi-step workflows that chain agents together. Create, edit, and manage playbooks that coordinate multiple agents to complete complex tasks.
-
-[Full guide →](playbooks.md)
-{% endtab %}
-{% endtabs %}
-
-## Stats bar
-
-At the top of the page, four metric cards give you an at-a-glance view:
-
-| Metric | What it shows |
+| Page | What it does |
 | --- | --- |
-| **Total Agents** | Number of agents in your workspace |
-| **Active Agents** | Agents currently online and processing |
-| **Categories** | How many distinct agent types you have |
-| **Avg Performance** | Aggregate success rate across all agents |
+| **Roster** | Lists your agents as cards or as a list. A card opens the agent's page. [Full guide →](roster.md) |
+| **Org Chart** | Shows your agents and who reports to whom. |
+| **Skills** | Manages the skills your workspace has, so you can switch them on for agents. |
+
+Each agent has one page of its own with seven tabs: **General**, **Persona**, **Capabilities**, **Model**, **Tools**, **Heartbeat** and **Activity**. One **Save** saves every tab you changed. [Full guide →](configuration.md)
 
 ## Quick start: Create your first agent
 
-1. Click **+ Create Agent** in the top right
-2. Pick a category and give the agent a name
-3. Choose a predefined persona (for example the Content Strategist or SEO Specialist persona; choose the Custom category to see every preset, including Code Reviewer), write your own, or skip it
-4. Select a model, then add tools and capabilities
-5. Click **Create Agent**
+1. On the Roster, click **New agent**
+2. Choose a category, then enter a name. Add a description and tags if you like
+3. Click **Create agent**
+4. The agent's page opens on **General**. Use the other tabs to choose a persona, a model, tools and capabilities
+5. Click **Save**
 
-Your agent appears on the roster immediately and is ready to receive messages. See [Creating an Agent](creating.md) for each step.
+The agent appears on the Roster and is ready to receive messages. See [Creating an Agent](creating.md) for each step.
 
 ### Agents on day one
 
@@ -71,16 +38,15 @@ Your agent appears on the roster immediately and is ready to receive messages. S
 The Studio marketplace has 100+ ready-made agents you can install. See [Marketplace Agents](../marketplace/agents.md).
 
 {% hint style="success" %}
-Start from a predefined persona or a marketplace agent. You can always customise the agent later from the [Agent Details](details.md) panel.
+Start from a marketplace agent, or create one and choose a persona. You can change any setting later on the agent's page.
 {% endhint %}
 
 ## Subpages
 
 | Page | Description |
 | --- | --- |
-| [Agent Roster](roster.md) | Browsing, filtering, and managing your agents |
-| [Creating an Agent](creating.md) | Step-by-step agent creation guide |
-| [Agent Details](details.md) | The per-agent detail panel (Overview, Performance, Plugins, Reports) |
-| [Configuration](configuration.md) | Global agent configuration |
+| [Agent Roster](roster.md) | Browsing, filtering, and opening your agents |
+| [Creating an Agent](creating.md) | The New agent form |
+| [The Agent Page](configuration.md) | The seven tabs, Save, status, and what each setting does |
 | [Coordination](coordination.md) | Multi-agent teamwork settings |
 | [Playbooks](playbooks.md) | Creating and managing multi-step workflows |
